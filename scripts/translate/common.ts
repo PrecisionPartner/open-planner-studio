@@ -49,7 +49,7 @@ export const termEntries = (tb: LangTermbase): [string, TermEntry][] =>
 export const EXISTING_TARGETS = ['fr', 'de', 'es', 'zh', 'it', 'pt', 'pl', 'tr', 'ar', 'ja', 'ko', 'lo', 'fa'] as const;
 
 export const UI_BASELINE = [
-  ...EXISTING_TARGETS, 'ru', 'uk', 'cs', 'sk', 'sr', 'hr', 'bg', 'hu', 'ro', 'sv', 'nb', 'da', 'fi',
+  ...EXISTING_TARGETS, 'ru', 'uk', 'cs', 'sk', 'sr', 'hr', 'bg', 'hu', 'ro', 'sv', 'nb', 'da', 'fi', 'id',
 ] as const;
 
 export const hasUiBaseline = (lang: string): boolean =>
@@ -60,7 +60,7 @@ export const TBX_FILES: Record<string, string> = {
   pt: 'PORTUGUESE (PORTUGAL).tbx', pl: 'POLISH.tbx', tr: 'TURKISH.tbx', ar: 'ARABIC.tbx', ja: 'JAPANESE.tbx',
   ko: 'KOREAN.tbx', fa: 'PERSIAN.tbx', ru: 'RUSSIAN.tbx', uk: 'UKRAINIAN.tbx', cs: 'CZECH.tbx', sk: 'SLOVAK.tbx',
   sr: 'SERBIAN (CYRILLIC).tbx', hr: 'CROATIAN.tbx', bg: 'BULGARIAN.tbx', hu: 'HUNGARIAN.tbx', ro: 'ROMANIAN.tbx',
-  sv: 'SWEDISH.tbx', nb: 'NORWEGIAN BOKMÅL.tbx', da: 'DANISH.tbx', fi: 'FINNISH.tbx', lo: 'LAO.tbx', nl: 'DUTCH.tbx',
+  sv: 'SWEDISH.tbx', nb: 'NORWEGIAN BOKMÅL.tbx', da: 'DANISH.tbx', fi: 'FINNISH.tbx', lo: 'LAO.tbx', nl: 'DUTCH.tbx', id: 'INDONESIAN.tbx',
 };
 
 const PLURAL_SUFFIX = /_(zero|one|two|few|many|other)$/;

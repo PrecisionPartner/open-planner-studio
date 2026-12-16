@@ -28,6 +28,7 @@ import nbCommon from '@/i18n/locales/nb/common.json';
 import daCommon from '@/i18n/locales/da/common.json';
 import fiCommon from '@/i18n/locales/fi/common.json';
 import loCommon from '@/i18n/locales/lo/common.json';
+import idCommon from '@/i18n/locales/id/common.json';
 import arMenu from '@/i18n/locales/ar/menu.json';
 import deMenu from '@/i18n/locales/de/menu.json';
 import enMenu from '@/i18n/locales/en/menu.json';
@@ -56,6 +57,7 @@ import nbMenu from '@/i18n/locales/nb/menu.json';
 import daMenu from '@/i18n/locales/da/menu.json';
 import fiMenu from '@/i18n/locales/fi/menu.json';
 import loMenu from '@/i18n/locales/lo/menu.json';
+import idMenu from '@/i18n/locales/id/menu.json';
 import { LOCALES as UI_LOCALES } from '@/i18n/locales';
 import { checkVoltooid } from './checkKit';
 
@@ -75,6 +77,7 @@ const LOCALES: Record<string, { common: Bundle; menu: Bundle }> = {
   ro: { common: roCommon, menu: roMenu }, sv: { common: svCommon, menu: svMenu },
   nb: { common: nbCommon, menu: nbMenu }, da: { common: daCommon, menu: daMenu },
   fi: { common: fiCommon, menu: fiMenu }, lo: { common: loCommon, menu: loMenu },
+  id: { common: idCommon, menu: idMenu },
 };
 
 const KEYS = [

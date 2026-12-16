@@ -1,0 +1,1867 @@
+{
+  "_style": {
+    "address": "formal",
+    "note": "Indonesian scheduling and project software usually addresses the user formally (Anda) or avoids direct address; use formal, impersonal wording."
+  },
+  "activity-code": {
+    "term": "kode aktivitas",
+    "forms": [
+      "kode aktivitas",
+      "kode-kode aktivitas"
+    ],
+    "avoid": [
+      "kode kegiatan"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "actual-date": {
+    "term": "aktual",
+    "forms": [
+      "aktual"
+    ],
+    "avoid": [
+      "sebenarnya",
+      "nyata"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "actual-duration": {
+    "term": "durasi aktual",
+    "forms": [
+      "durasi aktual"
+    ],
+    "avoid": [
+      "durasi sebenarnya"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "actual-finish": {
+    "term": "selesai aktual",
+    "forms": [
+      "selesai aktual"
+    ],
+    "avoid": [
+      "akhir aktual",
+      "selesai sebenarnya"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "actual-start": {
+    "term": "mulai aktual",
+    "forms": [
+      "mulai aktual"
+    ],
+    "avoid": [
+      "mulai sebenarnya"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "actual-work": {
+    "term": "pekerjaan aktual",
+    "forms": [
+      "pekerjaan aktual"
+    ],
+    "avoid": [
+      "kerja sebenarnya",
+      "Kerja sebenarnya",
+      "kerja aktual"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "ai-assistant": {
+    "term": "asisten AI",
+    "forms": [
+      "asisten AI"
+    ],
+    "avoid": [
+      "AI assistant",
+      "bot AI"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "as-late-as-possible": {
+    "term": "selambat mungkin",
+    "forms": [
+      "selambat mungkin"
+    ],
+    "avoid": [
+      "paling lambat mungkin"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "as-soon-as-possible": {
+    "term": "sesegera mungkin",
+    "forms": [
+      "sesegera mungkin"
+    ],
+    "avoid": [
+      "secepat mungkin"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "assignment": {
+    "term": "penugasan",
+    "forms": [
+      "penugasan",
+      "penugasan-penugasan"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "assignment-curve": {
+    "term": "kurva penugasan",
+    "forms": [
+      "kurva penugasan"
+    ],
+    "avoid": [
+      "kurva tugas"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "baseline": {
+    "term": "baseline",
+    "forms": [
+      "baseline"
+    ],
+    "avoid": [
+      "garis dasar",
+      "acuan dasar"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "bei": {
+    "term": "indeks eksekusi baseline",
+    "forms": [
+      "indeks eksekusi baseline"
+    ],
+    "avoid": [
+      "indeks eksekusi garis dasar"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "calculate": {
+    "term": "hitung",
+    "forms": [
+      "hitung",
+      "menghitung",
+      "dihitung"
+    ],
+    "avoid": [
+      "kalkulasi"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "calculate-automatically": {
+    "term": "hitung otomatis",
+    "forms": [
+      "hitung otomatis",
+      "menghitung otomatis"
+    ],
+    "avoid": [
+      "kalkulasi otomatis"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "calculation-profile": {
+    "term": "profil penghitungan",
+    "forms": [
+      "profil penghitungan"
+    ],
+    "avoid": [
+      "profil kalkulasi"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "calendar": {
+    "term": "kalender",
+    "forms": [
+      "kalender",
+      "kalender-kalender"
+    ],
+    "avoid": [
+      "kalender Outlook"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "capacity": {
+    "term": "kapasitas",
+    "forms": [
+      "kapasitas"
+    ],
+    "avoid": [
+      "daya tampung"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "completion": {
+    "term": "penyelesaian",
+    "forms": [
+      "penyelesaian"
+    ],
+    "avoid": [
+      "completion",
+      "persen selesai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "constraint": {
+    "term": "batasan",
+    "forms": [
+      "batasan"
+    ],
+    "avoid": [
+      "kendala",
+      "constraint"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "constraint-type": {
+    "term": "jenis batasan",
+    "forms": [
+      "jenis batasan"
+    ],
+    "avoid": [
+      "tipe batasan",
+      "constraint type"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "construction-holiday": {
+    "term": "libur konstruksi",
+    "forms": [
+      "libur konstruksi"
+    ],
+    "avoid": [
+      "bouwvak"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "contour": {
+    "term": "kontur",
+    "forms": [
+      "kontur"
+    ],
+    "avoid": [
+      "pola kontur"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "convention": {
+    "term": "konvensi",
+    "forms": [
+      "konvensi",
+      "konvensi-konvensi"
+    ],
+    "avoid": [
+      "aturan"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "cost": {
+    "term": "biaya",
+    "forms": [
+      "biaya"
+    ],
+    "avoid": [
+      "harga",
+      "kosten"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "crash-recovery": {
+    "term": "pemulihan setelah crash",
+    "forms": [
+      "pemulihan setelah crash"
+    ],
+    "avoid": [
+      "pemulihan crash"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "critical": {
+    "term": "kritis",
+    "forms": [
+      "kritis"
+    ],
+    "avoid": [
+      "kritikal"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "critical-chains": {
+    "term": "rantai kritis",
+    "forms": [
+      "rantai kritis",
+      "rantai-rantai kritis"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "critical-path": {
+    "term": "jalur kritis",
+    "forms": [
+      "jalur kritis"
+    ],
+    "avoid": [
+      "lintasan kritis"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "critical-task": {
+    "term": "tugas kritis",
+    "forms": [
+      "tugas kritis"
+    ],
+    "avoid": [
+      "tugas penting",
+      "aktivitas kritis"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "current-finish": {
+    "term": "selesai terkini",
+    "forms": [
+      "selesai terkini"
+    ],
+    "avoid": [
+      "selesai saat ini"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "custom-field": {
+    "term": "bidang isian kustom",
+    "forms": [
+      "bidang isian kustom"
+    ],
+    "avoid": [
+      "bidang kustom"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "cycle": {
+    "term": "siklus",
+    "forms": [
+      "siklus",
+      "siklus-siklus"
+    ],
+    "avoid": [
+      "loop",
+      "lingkaran"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "day-task": {
+    "term": "tugas berbasis hari",
+    "forms": [
+      "tugas berbasis hari"
+    ],
+    "avoid": [
+      "tugas harian"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "dcma-assessment": {
+    "term": "penilaian 14 poin DCMA",
+    "forms": [
+      "penilaian 14 poin DCMA"
+    ],
+    "avoid": [
+      "penilaian 14 titik DCMA",
+      "DCMA 14-point assessment"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "deadline": {
+    "term": "tenggat waktu",
+    "forms": [
+      "tenggat waktu"
+    ],
+    "avoid": [
+      "deadline",
+      "batas waktu"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "default-value": {
+    "term": "default",
+    "forms": [
+      "default"
+    ],
+    "avoid": [
+      "standar",
+      "norma"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "distribution": {
+    "term": "distribusi",
+    "forms": [
+      "distribusi"
+    ],
+    "avoid": [
+      "sebaran"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "driving-relationship": {
+    "term": "dependensi penggerak",
+    "forms": [
+      "dependensi penggerak"
+    ],
+    "avoid": [
+      "relasi penggerak",
+      "hubungan penggerak",
+      "driving relationship"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "duration": {
+    "term": "durasi",
+    "forms": [
+      "durasi"
+    ],
+    "avoid": [
+      "lama",
+      "duration"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "early-finish": {
+    "term": "selesai paling awal",
+    "forms": [
+      "selesai paling awal"
+    ],
+    "avoid": [
+      "selesai awal"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "early-start": {
+    "term": "mulai paling awal",
+    "forms": [
+      "mulai paling awal"
+    ],
+    "avoid": [
+      "mulai awal"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "effort-driven": {
+    "term": "berbasis usaha",
+    "forms": [
+      "berbasis usaha"
+    ],
+    "avoid": [
+      "berbasis effort"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "elapsed-time": {
+    "term": "durasi kalender",
+    "forms": [
+      "durasi kalender"
+    ],
+    "avoid": [
+      "durasi terpakai",
+      "waktu berlalu"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "extension": {
+    "term": "ekstensi",
+    "forms": [
+      "ekstensi"
+    ],
+    "avoid": [
+      "add-in",
+      "pelengkap"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "external-relation": {
+    "term": "dependensi eksternal",
+    "forms": [
+      "dependensi eksternal"
+    ],
+    "avoid": [
+      "tautan eksternal",
+      "hubungan antar proyek"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "file": {
+    "term": "file",
+    "forms": [
+      "file"
+    ],
+    "avoid": [
+      "berkas"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "finish": {
+    "term": "selesai",
+    "forms": [
+      "selesai"
+    ],
+    "avoid": [
+      "akhir"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "finish-driver": {
+    "term": "penggerak selesai",
+    "forms": [
+      "penggerak selesai"
+    ],
+    "avoid": [
+      "pendorong selesai",
+      "driver selesai"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "finish-no-earlier-than": {
+    "term": "selesai tidak lebih awal dari",
+    "forms": [
+      "selesai tidak lebih awal dari"
+    ],
+    "avoid": [
+      "selesai minimal"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "finish-no-later-than": {
+    "term": "selesai tidak lebih lambat dari",
+    "forms": [
+      "selesai tidak lebih lambat dari"
+    ],
+    "avoid": [
+      "selesai maksimal"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "finish-to-finish": {
+    "term": "selesai-ke-selesai",
+    "forms": [
+      "selesai-ke-selesai"
+    ],
+    "avoid": [
+      "selesai-selesai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "finish-to-start": {
+    "term": "selesai-ke-mulai",
+    "forms": [
+      "selesai-ke-mulai"
+    ],
+    "avoid": [
+      "selesai-mulai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "finish-variance": {
+    "term": "varians selesai",
+    "forms": [
+      "varians selesai"
+    ],
+    "avoid": [
+      "selisih selesai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "fixed-duration": {
+    "term": "durasi tetap",
+    "forms": [
+      "durasi tetap"
+    ],
+    "avoid": [
+      "durasi fixed"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "fixed-units": {
+    "term": "unit tetap",
+    "forms": [
+      "unit tetap"
+    ],
+    "avoid": [
+      "unit fixed"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "fixed-work": {
+    "term": "pekerjaan tetap",
+    "forms": [
+      "pekerjaan tetap"
+    ],
+    "avoid": [
+      "kerja tetap",
+      "kerja fixed"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "float": {
+    "term": "float",
+    "forms": [
+      "float"
+    ],
+    "avoid": [
+      "kelonggaran",
+      "kelengahan",
+      "tenggang"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "float-path": {
+    "term": "jalur float",
+    "forms": [
+      "jalur float"
+    ],
+    "avoid": [
+      "jalur kelonggaran"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "forecast-finish": {
+    "term": "perkiraan selesai",
+    "forms": [
+      "perkiraan selesai"
+    ],
+    "avoid": [
+      "prakiraan selesai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "free-float": {
+    "term": "free float",
+    "forms": [
+      "free float"
+    ],
+    "avoid": [
+      "kelonggaran bebas",
+      "kelonggaran waktu"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "gantt-bar": {
+    "term": "bilah Gantt",
+    "forms": [
+      "bilah Gantt"
+    ],
+    "avoid": [
+      "batang Gantt",
+      "taskbar"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "hammock": {
+    "term": "tugas hammock",
+    "forms": [
+      "tugas hammock"
+    ],
+    "avoid": [
+      "tugas hangmat"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "hard-constraint": {
+    "term": "batasan keras",
+    "forms": [
+      "batasan keras"
+    ],
+    "avoid": [
+      "kendala keras"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "histogram": {
+    "term": "histogram",
+    "forms": [
+      "histogram"
+    ],
+    "avoid": [
+      "diagram batang"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "holiday": {
+    "term": "hari libur",
+    "forms": [
+      "hari libur"
+    ],
+    "avoid": [
+      "hari besar"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "holiday-set": {
+    "term": "kumpulan hari libur",
+    "forms": [
+      "kumpulan hari libur"
+    ],
+    "avoid": [
+      "set hari libur"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "hour-distribution-in-phases": {
+    "term": "distribusi jam per periode",
+    "forms": [
+      "distribusi jam per periode"
+    ],
+    "avoid": [
+      "distribusi jam dalam fase",
+      "distribusi jam per fase"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "hour-planning": {
+    "term": "perencanaan per jam",
+    "forms": [
+      "perencanaan per jam"
+    ],
+    "avoid": [
+      "perencanaan jam",
+      "planning jam"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "hour-task": {
+    "term": "tugas berbasis jam",
+    "forms": [
+      "tugas berbasis jam"
+    ],
+    "avoid": [
+      "tugas jam",
+      "tugas per jam"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "indent": {
+    "term": "turunkan level",
+    "forms": [
+      "turunkan level"
+    ],
+    "avoid": [
+      "persempit",
+      "inden"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "interruption": {
+    "term": "interupsi",
+    "forms": [
+      "interupsi"
+    ],
+    "avoid": [
+      "istirahat kerja"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "lag": {
+    "term": "lag",
+    "forms": [
+      "lag"
+    ],
+    "avoid": [
+      "tunda"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "late-dates": {
+    "term": "tanggal paling lambat",
+    "forms": [
+      "tanggal paling lambat"
+    ],
+    "avoid": [
+      "tanggal terlambat"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "late-finish": {
+    "term": "selesai paling lambat",
+    "forms": [
+      "selesai paling lambat"
+    ],
+    "avoid": [
+      "selesai terlambat"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "late-start": {
+    "term": "mulai paling lambat",
+    "forms": [
+      "mulai paling lambat"
+    ],
+    "avoid": [
+      "mulai terlambat"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "layout": {
+    "term": "tata letak",
+    "forms": [
+      "tata letak"
+    ],
+    "avoid": [
+      "layout"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "lead": {
+    "term": "lead",
+    "forms": [
+      "lead"
+    ],
+    "avoid": [
+      "percepatan",
+      "prospek",
+      "lead time"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "leveling": {
+    "term": "perataan sumber daya",
+    "forms": [
+      "perataan sumber daya",
+      "perataan"
+    ],
+    "avoid": [
+      "pendataran",
+      "leveling"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "leveling-delay": {
+    "term": "penundaan perataan",
+    "forms": [
+      "penundaan perataan"
+    ],
+    "avoid": [
+      "penundaan pemeringkatan",
+      "penundaan leveling"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "link-tasks": {
+    "term": "tautkan",
+    "forms": [
+      "tautkan",
+      "menautkan",
+      "ditautkan",
+      "tertaut"
+    ],
+    "avoid": [
+      "tautan",
+      "link",
+      "hyperlink"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "longest-path": {
+    "term": "jalur terpanjang",
+    "forms": [
+      "jalur terpanjang"
+    ],
+    "avoid": [
+      "jalur terlama"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "manually-scheduled": {
+    "term": "dijadwalkan manual",
+    "forms": [
+      "dijadwalkan manual"
+    ],
+    "avoid": [
+      "jadwal otomatis"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "max-units": {
+    "term": "unit maksimum",
+    "forms": [
+      "unit maksimum"
+    ],
+    "avoid": [
+      "maks. unit"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "milestone": {
+    "term": "milestone",
+    "forms": [
+      "milestone"
+    ],
+    "avoid": [
+      "tonggak"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "milestone-kind": {
+    "term": "jenis milestone",
+    "forms": [
+      "jenis milestone"
+    ],
+    "avoid": [
+      "tipe milestone"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "mini-map": {
+    "term": "peta mini",
+    "forms": [
+      "peta mini"
+    ],
+    "avoid": [
+      "minimap"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "missed-task": {
+    "term": "tugas terlambat",
+    "forms": [
+      "tugas terlambat"
+    ],
+    "avoid": [
+      "tugas terlewat",
+      "tugas gagal"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "must-finish-on": {
+    "term": "harus selesai pada",
+    "forms": [
+      "harus selesai pada"
+    ],
+    "avoid": [
+      "wajib selesai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "must-start-on": {
+    "term": "harus mulai pada",
+    "forms": [
+      "harus mulai pada"
+    ],
+    "avoid": [
+      "wajib mulai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "near-critical": {
+    "term": "hampir kritis",
+    "forms": [
+      "hampir kritis"
+    ],
+    "avoid": [
+      "near critical"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "negative-float": {
+    "term": "float negatif",
+    "forms": [
+      "float negatif"
+    ],
+    "avoid": [
+      "kelonggaran negatif"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "non-working-day": {
+    "term": "hari non-kerja",
+    "forms": [
+      "hari non-kerja"
+    ],
+    "avoid": [
+      "hari libur kerja"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "occupancy": {
+    "term": "pemanfaatan",
+    "forms": [
+      "pemanfaatan"
+    ],
+    "avoid": [
+      "okupansi",
+      "bezetting"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "out-of-sequence-progress": {
+    "term": "kemajuan di luar urutan",
+    "forms": [
+      "kemajuan di luar urutan"
+    ],
+    "avoid": [
+      "out-of-sequence"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "outdent": {
+    "term": "naikkan level",
+    "forms": [
+      "naikkan level"
+    ],
+    "avoid": [
+      "perluas",
+      "inden negatif"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "overallocation": {
+    "term": "alokasi berlebihan",
+    "forms": [
+      "alokasi berlebihan"
+    ],
+    "avoid": [
+      "overalokasi"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "path-tracing": {
+    "term": "penelusuran jalur",
+    "forms": [
+      "penelusuran jalur"
+    ],
+    "avoid": [
+      "pelacakan jalur"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "percent-complete": {
+    "term": "persentase selesai",
+    "forms": [
+      "persentase selesai"
+    ],
+    "avoid": [
+      "% selesai"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "period": {
+    "term": "periode",
+    "forms": [
+      "periode"
+    ],
+    "avoid": [
+      "menstruasi"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "planned": {
+    "term": "terencana",
+    "forms": [
+      "terencana"
+    ],
+    "avoid": [
+      "rencana"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "planned-work": {
+    "term": "pekerjaan terencana",
+    "forms": [
+      "pekerjaan terencana"
+    ],
+    "avoid": [
+      "pekerjaan rencana"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "predecessor": {
+    "term": "pendahulu",
+    "forms": [
+      "pendahulu"
+    ],
+    "avoid": [
+      "predesesor"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "progress": {
+    "term": "kemajuan",
+    "forms": [
+      "kemajuan"
+    ],
+    "avoid": [
+      "progres"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "progress-line": {
+    "term": "garis kemajuan",
+    "forms": [
+      "garis kemajuan"
+    ],
+    "avoid": [
+      "garis progres"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "progress-mode": {
+    "term": "mode kemajuan",
+    "forms": [
+      "mode kemajuan"
+    ],
+    "avoid": [
+      "mode progres"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "project-finish": {
+    "term": "tanggal selesai proyek",
+    "forms": [
+      "tanggal selesai proyek"
+    ],
+    "avoid": [
+      "selesai proyek"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "project-info": {
+    "term": "informasi proyek",
+    "forms": [
+      "informasi proyek"
+    ],
+    "avoid": [
+      "info proyek"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "project-start": {
+    "term": "tanggal mulai proyek",
+    "forms": [
+      "tanggal mulai proyek"
+    ],
+    "avoid": [
+      "mulai proyek"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "properties-panel": {
+    "term": "panel properti",
+    "forms": [
+      "panel properti"
+    ],
+    "avoid": [
+      "panel atribut"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "rate": {
+    "term": "tarif",
+    "forms": [
+      "tarif"
+    ],
+    "avoid": [
+      "rate",
+      "tarif standar",
+      "beri peringkat"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "read-only": {
+    "term": "baca-saja",
+    "forms": [
+      "baca-saja"
+    ],
+    "avoid": [
+      "hanya baca"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "recalculate": {
+    "term": "hitung ulang",
+    "forms": [
+      "hitung ulang",
+      "menghitung ulang"
+    ],
+    "avoid": [
+      "kalkulasi ulang"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "relation": {
+    "term": "dependensi",
+    "forms": [
+      "dependensi"
+    ],
+    "avoid": [
+      "hubungan",
+      "relasi"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "relationship-type": {
+    "term": "jenis dependensi",
+    "forms": [
+      "jenis dependensi"
+    ],
+    "avoid": [
+      "tipe dependensi"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "remaining-duration": {
+    "term": "sisa durasi",
+    "forms": [
+      "sisa durasi"
+    ],
+    "avoid": [
+      "durasi sisa"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "remaining-work": {
+    "term": "sisa pekerjaan",
+    "forms": [
+      "sisa pekerjaan"
+    ],
+    "avoid": [
+      "pekerjaan sisa"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "report": {
+    "term": "laporan",
+    "forms": [
+      "laporan"
+    ],
+    "avoid": [
+      "lapor",
+      "pelaporan"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "report-type": {
+    "term": "jenis laporan",
+    "forms": [
+      "jenis laporan"
+    ],
+    "avoid": [
+      "tipe laporan"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "resource": {
+    "term": "sumber daya",
+    "forms": [
+      "sumber daya"
+    ],
+    "avoid": [
+      "resource"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "resource-library": {
+    "term": "pustaka sumber daya",
+    "forms": [
+      "pustaka sumber daya",
+      "pustaka"
+    ],
+    "avoid": [
+      "perpustakaan",
+      "pustaka kode"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "resource-panel": {
+    "term": "panel sumber daya",
+    "forms": [
+      "panel sumber daya"
+    ],
+    "avoid": [
+      "panel resource"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "resource-type": {
+    "term": "jenis sumber daya",
+    "forms": [
+      "jenis sumber daya"
+    ],
+    "avoid": [
+      "tipe resource"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "ribbon": {
+    "term": "pita",
+    "forms": [
+      "pita"
+    ],
+    "avoid": [
+      "ribbon"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "ribbon-tab": {
+    "term": "tab pita",
+    "forms": [
+      "tab pita",
+      "tab-tab pita"
+    ],
+    "avoid": [
+      "tab ribbon"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "round-trip": {
+    "term": "round-trip",
+    "forms": [
+      "round-trip"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "schedule": {
+    "term": "jadwal",
+    "forms": [
+      "jadwal"
+    ],
+    "avoid": [
+      "skedul"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "schedule-error": {
+    "term": "kesalahan jadwal",
+    "forms": [
+      "kesalahan jadwal"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "secondary-constraint": {
+    "term": "batasan sekunder",
+    "forms": [
+      "batasan sekunder"
+    ],
+    "avoid": [
+      "constraint sekunder"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "shift": {
+    "term": "shift",
+    "forms": [
+      "shift"
+    ],
+    "avoid": [
+      "ploeg",
+      "pergeseran"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "source-task": {
+    "term": "tugas sumber",
+    "forms": [
+      "tugas sumber"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "split-task": {
+    "term": "tugas terbagi",
+    "forms": [
+      "tugas terbagi"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "split-view": {
+    "term": "tampilan terpisah",
+    "forms": [
+      "tampilan terpisah"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "start-driver": {
+    "term": "penggerak mulai",
+    "forms": [
+      "penggerak mulai"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "start-float": {
+    "term": "float mulai",
+    "forms": [
+      "float mulai"
+    ],
+    "avoid": [
+      "kelonggaran mulai",
+      "kelengahan mulai"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "start-no-earlier-than": {
+    "term": "mulai tidak lebih awal dari",
+    "forms": [
+      "mulai tidak lebih awal dari"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "start-no-later-than": {
+    "term": "mulai tidak lebih lambat dari",
+    "forms": [
+      "mulai tidak lebih lambat dari"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "start-to-finish": {
+    "term": "mulai-ke-selesai",
+    "forms": [
+      "mulai-ke-selesai"
+    ],
+    "avoid": [
+      "mulai-selesai"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "start-to-start": {
+    "term": "mulai-ke-mulai",
+    "forms": [
+      "mulai-ke-mulai"
+    ],
+    "avoid": [
+      "mulai-mulai"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "start-variance": {
+    "term": "varians mulai",
+    "forms": [
+      "varians mulai"
+    ],
+    "avoid": [
+      "variansi mulai"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "status-bar": {
+    "term": "bilah status",
+    "forms": [
+      "bilah status"
+    ],
+    "avoid": [
+      "status bar"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "status-date": {
+    "term": "tanggal status",
+    "forms": [
+      "tanggal status"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "subtask": {
+    "term": "subtugas",
+    "forms": [
+      "subtugas",
+      "subtugas-subtugas"
+    ],
+    "avoid": [
+      "sub-tugas"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "successor": {
+    "term": "penerus",
+    "forms": [
+      "penerus",
+      "para penerus"
+    ],
+    "avoid": [
+      "successor"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "summary-task": {
+    "term": "tugas rangkuman",
+    "forms": [
+      "tugas rangkuman",
+      "tugas-tugas rangkuman"
+    ],
+    "avoid": [
+      "tugas ringkasan"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "table-column": {
+    "term": "kolom",
+    "forms": [
+      "kolom",
+      "kolom-kolom"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "task": {
+    "term": "tugas",
+    "forms": [
+      "tugas",
+      "tugas-tugas"
+    ],
+    "avoid": [
+      "taak"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "task-grid": {
+    "term": "daftar tugas",
+    "forms": [
+      "daftar tugas"
+    ],
+    "avoid": [
+      "tabel tugas"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "task-type": {
+    "term": "jenis tugas",
+    "forms": [
+      "jenis tugas"
+    ],
+    "avoid": [
+      "tipe tugas"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "threshold": {
+    "term": "ambang",
+    "forms": [
+      "ambang"
+    ],
+    "avoid": [
+      "threshold"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "time-scale": {
+    "term": "skala waktu",
+    "forms": [
+      "skala waktu"
+    ],
+    "avoid": [
+      "timescale"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "total-float": {
+    "term": "total float",
+    "forms": [
+      "total float"
+    ],
+    "avoid": [
+      "kelonggaran total",
+      "kelengahan total"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "tutorial": {
+    "term": "tutorial",
+    "forms": [
+      "tutorial",
+      "tutorial-tutorial"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "units": {
+    "term": "unit penugasan",
+    "forms": [
+      "unit penugasan"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "variance": {
+    "term": "varians",
+    "forms": [
+      "varians"
+    ],
+    "avoid": [
+      "variansi"
+    ],
+    "source": "tbx",
+    "status": "arbitrated"
+  },
+  "variance-report": {
+    "term": "laporan varians",
+    "forms": [
+      "laporan varians"
+    ],
+    "avoid": [
+      "laporan variansi"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "violated-constraint": {
+    "term": "batasan dilanggar",
+    "forms": [
+      "batasan dilanggar"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "wbs": {
+    "term": "struktur rincian kerja",
+    "forms": [
+      "struktur rincian kerja"
+    ],
+    "source": "tbx",
+    "status": "tbx-chosen"
+  },
+  "wbs-element": {
+    "term": "elemen WBS",
+    "forms": [
+      "elemen WBS",
+      "elemen-elemen WBS"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "work": {
+    "term": "pekerjaan",
+    "forms": [
+      "pekerjaan"
+    ],
+    "avoid": [
+      "tempat kerja"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "work-block": {
+    "term": "blok waktu kerja",
+    "forms": [
+      "blok waktu kerja",
+      "blok kerja"
+    ],
+    "avoid": [
+      "blokir",
+      "blok teks",
+      "paket kerja",
+      "blok"
+    ],
+    "source": "model",
+    "status": "arbitrated"
+  },
+  "work-break": {
+    "term": "istirahat",
+    "forms": [
+      "istirahat",
+      "waktu istirahat"
+    ],
+    "avoid": [
+      "gangguan",
+      "putus",
+      "hentian"
+    ],
+    "source": "tbx",
+    "status": "tbx"
+  },
+  "work-calendar": {
+    "term": "kalender kerja",
+    "forms": [
+      "kalender kerja"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "work-category": {
+    "term": "kategori pekerjaan",
+    "forms": [
+      "kategori pekerjaan",
+      "kategori-kategori pekerjaan"
+    ],
+    "avoid": [
+      "jenis pekerjaan"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "work-hours": {
+    "term": "jam kerja",
+    "forms": [
+      "jam kerja"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "workday": {
+    "term": "hari kerja",
+    "forms": [
+      "hari kerja",
+      "hari-hari kerja"
+    ],
+    "avoid": [
+      "WORKDAY",
+      "hari kerja penuh"
+    ],
+    "source": "model",
+    "status": "model"
+  },
+  "working-time": {
+    "term": "waktu kerja",
+    "forms": [
+      "waktu kerja"
+    ],
+    "avoid": [
+      "ketersediaan"
+    ],
+    "source": "model",
+    "status": "model"
+  }
+}

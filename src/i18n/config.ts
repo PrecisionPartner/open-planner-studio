@@ -40,6 +40,7 @@ export const LANGUAGE_LABELS: Record<Locale, [string, string]> = {
   nb: ['NB', 'Norsk bokmål'],
   da: ['DA', 'Dansk'],
   fi: ['FI', 'Suomi'],
+  id: ['ID', 'Bahasa Indonesia'],
 };
 
 const BROWSER_LANGUAGE_ALIASES: Record<string, Locale> = { no: 'nb', nn: 'nb' };

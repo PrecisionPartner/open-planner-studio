@@ -5,7 +5,7 @@ import { REQUIRED_LOCALES } from '../../scripts/i18n-tools';
 import { checkVoltooid } from './checkKit';
 
 const LOCALES = [
-  'ar', 'bg', 'cs', 'da', 'de', 'en', 'es', 'fa', 'fi', 'fr', 'hr', 'hu', 'it', 'ja', 'ko', 'lo', 'nb', 'nl', 'pl', 'pt',
+  'ar', 'bg', 'cs', 'da', 'de', 'en', 'es', 'fa', 'fi', 'fr', 'hr', 'hu', 'id', 'it', 'ja', 'ko', 'lo', 'nb', 'nl', 'pl', 'pt',
   'ro', 'ru', 'sk', 'sr', 'sv', 'tr', 'uk', 'zh',
 ] as const;
 
@@ -242,6 +242,7 @@ const relationColumnWords: Record<(typeof LOCALES)[number], readonly [string, st
   nb: ['Forgjengere', 'Etterfølgere'],
   da: ['Foregående opgaver', 'Efterfølgende opgaver'],
   fi: ['Edeltäjät', 'Seuraajat'],
+  id: ['Pendahulu', 'Penerus'],
 };
 for (const locale of LOCALES) {
   const value = at(commonByLocale.get(locale), 'notifications.summaryRelationsDropped');
