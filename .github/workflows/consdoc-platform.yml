@@ -1,0 +1,36 @@
+# Fork PrecisionPartner: bundel `build:platform` untuk Consdoc (web_consdoc menyajikannya di /ops/).
+#
+# Tag `consdoc-*` (bukan `v*`, supaya release.yml bawaan OPS tidak ikut jalan) membangun bundel
+# dan melampirkannya ke GitHub Release sebagai `ops-platform.tar.gz`. web_consdoc mengunduhnya
+# lewat `scripts/fetch-ops.mjs` sesuai tag di `ops.version`.
+name: Consdoc platform bundle
+
+on:
+  push:
+    tags:
+      - 'consdoc-*'
+
+permissions:
+  contents: read
+
+jobs:
+  bundle:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: 'npm'
+      - run: npm ci
+      - run: npm run build:platform -- --base /ops/
+      - name: Pack
+        run: tar -czf ops-platform.tar.gz -C dist-platform .
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" ops-platform.tar.gz --title "$TAG" --notes "Bundel build:platform (--base /ops/) untuk Consdoc."
